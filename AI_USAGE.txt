@@ -1,0 +1,3 @@
+AI Usage
+
+AI was used for checking the data logic. It pointed out that one function logic was wrong, so I changed it after understanding what the correct logic should be.I also used AI to check the detector output. After reviewing the output, it concluded that the final result was correct.

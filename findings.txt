@@ -1,0 +1,6 @@
+Findings
+beaconing | host=10.20.4.62 | destination=203.0.113.77 | port=8443 | why=4 repeated flows every 300 seconds to destination/port not in baseline
+port_scan | host=10.20.4.77 | destination=10.20.4.10,10.20.4.11,10.20.4.12,10.20.4.13,10.20.4.14,10.20.4.15 | port=22,3389,445 | why=host touched 6 destinations on admin ports [22, 445, 3389]; baseline ports were [443]
+exfil | host=10.20.4.45 | destination=198.51.100.42 | port=443 | why=bytes_out 1887436800 is more than 10x host p95 3072 bytes
+
+Total findings: 3
